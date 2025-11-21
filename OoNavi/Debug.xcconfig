@@ -1,0 +1,16 @@
+//
+//  Debug.xcconfig
+//  OoNavi
+//
+//  Created by gomoal on 2025/11/11.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+APP_NAME = OoNavi
+BASE_URL = http:/$()/localhost
+MEMBER_REGISTER_URL = https:/$()/oonavi.jp/member/register
+MEMBER_LOGIN_URL = https:/$()/oonavi.jp/member/login
+LOG_FILE_PATH = $(SRCROOT)/error.log
+TIMEOUT = 30

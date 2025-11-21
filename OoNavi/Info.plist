@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>APP_NAME</key>
+	<string>${APP_NAME}</string>
+	<key>BASE_URL</key>
+	<string>${BASE_URL}</string>
+	<key>LOG_FILE_PATH</key>
+	<string>${LOG_FILE_PATH}</string>
+	<key>MEMBER_LOGIN_URL</key>
+	<string>${MEMBER_LOGIN_URL}</string>
+	<key>MEMBER_REGISTER_URL</key>
+	<string>${MEMBER_REGISTER_URL}</string>
+	<key>TIMEOUT</key>
+	<string>${TIMEOUT}</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Gilroy-Bold.ttf</string>
+		<string>Gilroy-Regular.ttf</string>
+		<string>Gilroy-SemiBold.tff</string>
+		<string>Gilroy-Medium.ttf</string>
+	</array>
+</dict>
+</plist>
